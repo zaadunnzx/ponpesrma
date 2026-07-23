@@ -20,7 +20,7 @@ function App() {
       <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="container">
           <div className="nav-brand">
-            <img src="/logo.png" alt="Logo Ponpes RMA Sedan" className="navbar-logo" />
+            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Logo Ponpes RMA Sedan" className="navbar-logo" />
           </div>
           
           <div className="nav-links">
@@ -66,7 +66,7 @@ function App() {
           <div className="hero-image-wrapper animate-fade-up delay-200">
             {/* Menggunakan foto asli pesantren yang diupload user */}
             <img 
-              src="/pondok.jpg" 
+              src={`${import.meta.env.BASE_URL}pondok.jpg`} 
               alt="Asrama Pondok Pesantren RMA Sedan" 
               className="hero-side-image" 
             />
