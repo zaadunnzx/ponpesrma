@@ -10,6 +10,10 @@
   --slate-900: #0f172a;
   --slate-800: #1e293b;
   --slate-600: #475569;
+  --slate-500: #64748b;
+  --slate-400: #94a3b8;
+  --slate-300: #cbd5e1;
+  --slate-200: #e2e8f0;
   --slate-100: #f1f5f9;
   --white: #ffffff;
 }
@@ -505,3 +509,19 @@ section {
   }
 }
 
+
+/* Form Styles */
+input, textarea {
+  transition: all 0.3s ease;
+  background-color: var(--white);
+  outline: none;
+}
+
+input:hover, textarea:hover {
+  border-color: var(--slate-400) !important;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--emerald-500) !important;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
