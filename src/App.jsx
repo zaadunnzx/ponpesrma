@@ -31,7 +31,7 @@ function App() {
             <a href="#program">Program</a>
             <a href="#fasilitas">Fasilitas</a>
             <a href="#ppdb">PPDB</a>
-            <button className="btn btn-primary">Daftar</button>
+            <a href="#ppdb" className="btn btn-primary" style={{ textDecoration: 'none' }}>Daftar</a>
           </div>
 
           <button 
@@ -57,12 +57,9 @@ function App() {
               yang fokus pada pengkajian literatur klasik (Kitab Kuning) untuk mencetak kader ulama yang tangguh dan berakhlakul karimah.
             </p>
             <div className="hero-buttons">
-              <button className="btn btn-primary">
+              <a href="#ppdb" className="btn btn-primary" style={{ textDecoration: 'none' }}>
                 Daftar Sekarang <ChevronRight size={18} />
-              </button>
-              <button className="btn btn-outline" style={{ color: 'white', borderColor: 'white' }}>
-                Virtual Tour
-              </button>
+              </a>
             </div>
           </div>
           <div className="hero-image-wrapper animate-fade-up delay-200">
