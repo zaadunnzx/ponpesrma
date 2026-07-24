@@ -1,6 +1,8 @@
 import { useState, useEffect } from 'react';
-import { BookOpen, Users, Trophy, ChevronRight, Menu, X, Home, Book, Monitor, Heart, CheckCircle2 } from 'lucide-react';
+import { BookOpen, Users, Trophy, ChevronRight, Menu, X, Home, Book, Monitor, Heart, CheckCircle2, ScrollText, PenTool } from 'lucide-react';
 import './index.css';
+import brandLogo from './assets/brand-logo.png';
+import pondokImg from './assets/pondok.jpg';
 
 function App() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -20,7 +22,7 @@ function App() {
       <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
         <div className="container">
           <div className="nav-brand">
-            <img src={`${import.meta.env.BASE_URL}logo.png`} alt="Logo Ponpes RMA Sedan" className="navbar-logo" />
+            <img src={brandLogo} alt="Logo Ponpes RMA Sedan" className="navbar-logo" />
           </div>
           
           <div className="nav-links">
@@ -51,8 +53,8 @@ function App() {
               <span>Berakhlak & Mandiri</span>
             </h1>
             <p>
-              Pondok Pesantren RMA Sedan menggabungkan pendidikan salafiyah tradisional 
-              dengan keahlian modern untuk mencetak kader ulama dan profesional.
+              Pondok Pesantren RMA Sedan adalah lembaga pendidikan salafiyah murni 
+              yang fokus pada pengkajian literatur klasik (Kitab Kuning) untuk mencetak kader ulama yang tangguh dan berakhlakul karimah.
             </p>
             <div className="hero-buttons">
               <button className="btn btn-primary">
@@ -66,7 +68,7 @@ function App() {
           <div className="hero-image-wrapper animate-fade-up delay-200">
             {/* Menggunakan foto asli pesantren yang diupload user */}
             <img 
-              src={`${import.meta.env.BASE_URL}pondok.jpg`} 
+              src={pondokImg} 
               alt="Asrama Pondok Pesantren RMA Sedan" 
               className="hero-side-image" 
             />
@@ -91,7 +93,7 @@ function App() {
                 Didirikan dengan niat luhur untuk mencetak generasi Rabbani, Ponpes RMA Sedan telah menjadi kawah candradimuka bagi ribuan santri dari berbagai daerah.
               </p>
               <p style={{ color: 'var(--slate-600)', marginBottom: '24px' }}>
-                Kami memadukan sistem pendidikan salaf (Kitab Kuning) dengan kurikulum modern sehingga lulusan kami tidak hanya kuat dalam ilmu agama, tetapi juga tangguh menghadapi tantangan zaman.
+                Kami istiqomah mempertahankan kemurnian pendidikan salaf melalui metode sorogan, bandongan, dan musyawarah. Lulusan kami dipersiapkan menjadi mutafaqqih fiddin yang teguh memegang tradisi keilmuan ulama salafus shalih.
               </p>
               <button className="btn btn-outline">Baca Selengkapnya</button>
             </div>
@@ -128,8 +130,7 @@ function App() {
         <div className="container">
           <h2 className="section-title animate-fade-up">Program Unggulan</h2>
           <p className="section-subtitle animate-fade-up delay-100">
-            Kurikulum terpadu yang dirancang khusus untuk mengoptimalkan potensi santri 
-            dalam ilmu agama dan keterampilan praktis.
+            Kurikulum salafiyah murni yang dirancang khusus untuk mencetak santri yang mendalam ilmu agamanya (Tafaqquh Fiddin) dan kuat tauhidnya.
           </p>
 
           <div className="grid-3">
@@ -138,7 +139,7 @@ function App() {
                 <BookOpen size={32} />
               </div>
               <h3>Kajian Kitab Kuning</h3>
-              <p>Mendalami turats Islam dengan metode sorogan dan bandongan langsung di bawah bimbingan para Kiai.</p>
+              <p>Mendalami turats Islam dengan metode sorogan dan bandongan klasik langsung di bawah bimbingan para Kiai.</p>
             </div>
             
             <div className="program-card glass animate-fade-up delay-200">
@@ -146,15 +147,15 @@ function App() {
                 <Users size={32} />
               </div>
               <h3>Tahfidzul Qur'an</h3>
-              <p>Program menghafal Al-Qur'an dengan target mutqin, dibina oleh para asatidz yang bersanad.</p>
+              <p>Program menghafal Al-Qur'an dengan target mutqin dan berakhlak Qur'ani, dibina oleh para asatidz bersanad.</p>
             </div>
 
             <div className="program-card glass animate-fade-up delay-300">
               <div className="program-icon">
-                <Trophy size={32} />
+                <ScrollText size={32} />
               </div>
-              <h3>Life Skills & IT</h3>
-              <p>Pembekalan keterampilan wirausaha dan teknologi informasi agar santri siap menghadapi era digital.</p>
+              <h3>Bahtsul Masail</h3>
+              <p>Forum diskusi ilmiah dan pendalaman kajian fiqih kontemporer berbasis kitab kuning untuk melatih ketajaman intelektual santri.</p>
             </div>
           </div>
         </div>
@@ -184,10 +185,10 @@ function App() {
             </div>
             <div style={{ textAlign: 'center' }} className="animate-fade-up delay-300">
               <div className="program-icon" style={{ margin: '0 auto 16px', background: 'var(--slate-100)', color: 'var(--emerald-600)' }}>
-                <Monitor size={32} />
+                <PenTool size={32} />
               </div>
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '8px' }}>Lab Komputer</h4>
-              <p style={{ color: 'var(--slate-600)', fontSize: '0.9rem' }}>Akses internet sehat untuk program Life Skills.</p>
+              <h4 style={{ fontSize: '1.2rem', marginBottom: '8px' }}>Aula Majelis</h4>
+              <p style={{ color: 'var(--slate-600)', fontSize: '0.9rem' }}>Ruang luas dan nyaman untuk kegiatan pengajian akbar dan Bahtsul Masail.</p>
             </div>
             <div style={{ textAlign: 'center' }} className="animate-fade-up delay-400">
               <div className="program-icon" style={{ margin: '0 auto 16px', background: 'var(--slate-100)', color: 'var(--emerald-600)' }}>
