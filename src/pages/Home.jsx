@@ -5,6 +5,10 @@ import '../index.css';
 import brandLogo from '../assets/brand-logo.png';
 import pondokImg from '../assets/pondok.jpg';
 import kegiatanImg from '../assets/kegiatan.jpg';
+import gedungImg from '../assets/gedung.jpg';
+import kamarTidurImg from '../assets/kamar-tidur.jpg';
+import musholaImg from '../assets/mushola.jpg';
+import kamarMandiImg from '../assets/kamar-mandi.jpg';
 
 function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -169,33 +173,41 @@ function Home() {
             Mendukung penuh kenyamanan ibadah dan belajar para santri dengan fasilitas yang modern dan asri.
           </p>
           <div className="grid-4">
-            <div style={{ textAlign: 'center' }} className="animate-fade-up delay-100">
-              <div className="program-icon" style={{ margin: '0 auto 16px', background: 'var(--slate-100)', color: 'var(--emerald-600)' }}>
-                <HomeIcon size={32} />
+            <div className="facility-card animate-fade-up delay-100">
+              <div className="facility-img-wrapper">
+                <img src={gedungImg} alt="Gedung Pesantren RMA Sedan" />
               </div>
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '8px' }}>Asrama Nyaman</h4>
-              <p style={{ color: 'var(--slate-600)', fontSize: '0.9rem' }}>Dilengkapi sirkulasi udara baik dan ranjang susun.</p>
+              <div className="facility-content">
+                <h4>Gedung Utama</h4>
+                <p>Kompleks gedung santri yang kokoh, megah, dan terawat untuk kegiatan pembelajaran.</p>
+              </div>
             </div>
-            <div style={{ textAlign: 'center' }} className="animate-fade-up delay-200">
-              <div className="program-icon" style={{ margin: '0 auto 16px', background: 'var(--slate-100)', color: 'var(--emerald-600)' }}>
-                <Book size={32} />
+            <div className="facility-card animate-fade-up delay-200">
+              <div className="facility-img-wrapper">
+                <img src={kamarTidurImg} alt="Kamar Tidur Santri RMA Sedan" />
               </div>
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '8px' }}>Perpustakaan</h4>
-              <p style={{ color: 'var(--slate-600)', fontSize: '0.9rem' }}>Ribuan literatur kitab kuning dan buku umum.</p>
+              <div className="facility-content">
+                <h4>Kamar Tidur Santri</h4>
+                <p>Asrama santri yang bersih, tertata rapi, serta memiliki sirkulasi udara yang nyaman.</p>
+              </div>
             </div>
-            <div style={{ textAlign: 'center' }} className="animate-fade-up delay-300">
-              <div className="program-icon" style={{ margin: '0 auto 16px', background: 'var(--slate-100)', color: 'var(--emerald-600)' }}>
-                <PenTool size={32} />
+            <div className="facility-card animate-fade-up delay-300">
+              <div className="facility-img-wrapper">
+                <img src={musholaImg} alt="Mushola & Majelis RMA Sedan" />
               </div>
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '8px' }}>Aula Majelis</h4>
-              <p style={{ color: 'var(--slate-600)', fontSize: '0.9rem' }}>Ruang luas dan nyaman untuk kegiatan pengajian akbar dan Bahtsul Masail.</p>
+              <div className="facility-content">
+                <h4>Mushola & Majelis</h4>
+                <p>Tempat ibadah khusyuk untuk salat berjemaah, sorogan, bandongan, dan dzikir bersama.</p>
+              </div>
             </div>
-            <div style={{ textAlign: 'center' }} className="animate-fade-up delay-400">
-              <div className="program-icon" style={{ margin: '0 auto 16px', background: 'var(--slate-100)', color: 'var(--emerald-600)' }}>
-                <Heart size={32} />
+            <div className="facility-card animate-fade-up delay-400">
+              <div className="facility-img-wrapper">
+                <img src={kamarMandiImg} alt="Kamar Mandi & Sanitasi RMA Sedan" />
               </div>
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '8px' }}>Klinik Santri</h4>
-              <p style={{ color: 'var(--slate-600)', fontSize: '0.9rem' }}>Fasilitas kesehatan 24 jam dengan dokter jaga.</p>
+              <div className="facility-content">
+                <h4>Kamar Mandi & Sanitasi</h4>
+                <p>Fasilitas MCK dan tempat wudu yang bersih, terawat, dan terjaga kesuciannya.</p>
+              </div>
             </div>
           </div>
         </div>

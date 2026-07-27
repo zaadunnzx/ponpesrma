@@ -637,3 +637,53 @@ input:focus, textarea:focus {
   font-weight: bold;
 }
 
+/* Facility Image Card */
+.facility-card {
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--slate-200);
+  transition: all 0.3s ease;
+}
+
+.facility-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px -10px rgba(6, 78, 59, 0.15);
+  border-color: var(--emerald-500);
+}
+
+.facility-img-wrapper {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.facility-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.facility-card:hover .facility-img-wrapper img {
+  transform: scale(1.08);
+}
+
+.facility-content {
+  padding: 20px;
+}
+
+.facility-content h4 {
+  font-size: 1.2rem;
+  color: var(--emerald-900);
+  margin-bottom: 8px;
+}
+
+.facility-content p {
+  color: var(--slate-600);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+
