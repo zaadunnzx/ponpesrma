@@ -4,6 +4,7 @@ import { BookOpen, Users, Trophy, ChevronRight, Menu, X, Home as HomeIcon, Book,
 import '../index.css';
 import brandLogo from '../assets/brand-logo.png';
 import pondokImg from '../assets/pondok.jpg';
+import kegiatanImg from '../assets/kegiatan.jpg';
 
 function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -81,7 +82,7 @@ function Home() {
           <div className="profil-grid">
             <div className="animate-fade-up">
               <img 
-                src="/kegiatan.jpg" 
+                src={kegiatanImg} 
                 alt="Kegiatan Santri" 
                 className="profil-image"
               />
@@ -321,7 +322,7 @@ function Home() {
             </div>
             <div className="modal-body">
               <img 
-                src="/kegiatan.jpg" 
+                src={kegiatanImg} 
                 alt="Kegiatan Santri RMA Sedan" 
                 style={{ width: '100%', maxHeight: '320px', objectFit: 'cover', borderRadius: '12px', marginBottom: '24px' }}
               />
