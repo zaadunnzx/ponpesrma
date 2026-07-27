@@ -106,20 +106,20 @@ function Home() {
         <div className="container">
           <div className="grid-4">
             <div className="stat-box animate-fade-up">
-              <div className="stat-number">15+</div>
+              <div className="stat-number">121</div>
               <div className="stat-label">Tahun Berdiri</div>
             </div>
             <div className="stat-box animate-fade-up delay-100">
-              <div className="stat-number">850+</div>
+              <div className="stat-number">50+</div>
               <div className="stat-label">Santri Aktif</div>
             </div>
             <div className="stat-box animate-fade-up delay-200">
-              <div className="stat-number">45</div>
+              <div className="stat-number">15</div>
               <div className="stat-label">Ustaz & Pengajar</div>
             </div>
             <div className="stat-box animate-fade-up delay-300">
-              <div className="stat-number">120+</div>
-              <div className="stat-label">Prestasi Nasional</div>
+              <div className="stat-number">50+</div>
+              <div className="stat-label">Prestasi</div>
             </div>
           </div>
         </div>
