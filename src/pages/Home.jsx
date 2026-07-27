@@ -80,7 +80,7 @@ function Home() {
           <div className="profil-grid">
             <div className="animate-fade-up">
               <img 
-                src="https://images.unsplash.com/photo-1577894564560-b6f722fffd86?q=80&w=800&auto=format&fit=crop" 
+                src="/kegiatan.jpg" 
                 alt="Kegiatan Santri" 
                 className="profil-image"
               />
