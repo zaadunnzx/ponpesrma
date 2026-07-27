@@ -8,6 +8,7 @@ import pondokImg from '../assets/pondok.jpg';
 function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isProfileModalOpen, setIsProfileModalOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -93,7 +94,7 @@ function Home() {
               <p style={{ color: 'var(--slate-600)', marginBottom: '24px' }}>
                 Kami istiqomah mempertahankan kemurnian pendidikan salaf melalui metode sorogan, bandongan, dan musyawarah. Lulusan kami dipersiapkan menjadi mutafaqqih fiddin yang teguh memegang tradisi keilmuan ulama salafus shalih.
               </p>
-              <button className="btn btn-outline">Baca Selengkapnya</button>
+              <button className="btn btn-outline" onClick={() => setIsProfileModalOpen(true)}>Baca Selengkapnya</button>
             </div>
           </div>
         </div>
@@ -303,6 +304,82 @@ function Home() {
           </div>
         </div>
       </footer>
+
+      {/* Modal Profile / Sejarah & Visi Misi */}
+      {isProfileModalOpen && (
+        <div className="modal-overlay" onClick={() => setIsProfileModalOpen(false)}>
+          <div className="modal-container" onClick={(e) => e.stopPropagation()}>
+            <div className="modal-header">
+              <h2>Profil, Sejarah & Visi Misi</h2>
+              <button 
+                className="modal-close-btn"
+                onClick={() => setIsProfileModalOpen(false)}
+                aria-label="Tutup modal"
+              >
+                <X size={20} />
+              </button>
+            </div>
+            <div className="modal-body">
+              <img 
+                src="/kegiatan.jpg" 
+                alt="Kegiatan Santri RMA Sedan" 
+                style={{ width: '100%', maxHeight: '320px', objectFit: 'cover', borderRadius: '12px', marginBottom: '24px' }}
+              />
+
+              <h3 className="modal-section-title">
+                <ScrollText size={22} color="var(--emerald-600)" />
+                Sejarah Berdirinya Ponpes RMA Sedan
+              </h3>
+              <p style={{ color: 'var(--slate-600)', marginBottom: '16px', lineHeight: '1.7' }}>
+                Pondok Pesantren RMA (Riyadlotut Tholibin / Roudlotul Muta'allimin) Sedan didirikan atas dasar semangat dakwah dan keikhlasan untuk melestarikan tradisi keilmuan Islam Salafus Shalih. Berawal dari majelis taklim kecil yang dibina oleh para ulama sepuh, kini Ponpes RMA Sedan berkembang menjadi kawah candradimuka pendidikan karakter dan kajian kitab kuning di wilayah Sedan dan sekitarnya.
+              </p>
+              <p style={{ color: 'var(--slate-600)', marginBottom: '24px', lineHeight: '1.7' }}>
+                Selama bertahun-tahun, pesantren tetap konsisten memegang teguh ajaran Ahlussunnah wal Jama'ah An-Nahdliyyah, mendidik santri agar memiliki kedalaman spiritual (tata krama & akhlakul karimah) sekaligus kecerdasan intelektual dalam memahami literatur klasik (kitab kuning).
+              </p>
+
+              <h3 className="modal-section-title">
+                <BookOpen size={22} color="var(--emerald-600)" />
+                Visi Pesantren
+              </h3>
+              <div style={{ background: 'var(--slate-100)', padding: '18px 24px', borderRadius: '12px', borderLeft: '4px solid var(--emerald-600)', marginBottom: '24px' }}>
+                <p style={{ fontWeight: '500', color: 'var(--emerald-900)', fontSize: '1.05rem', fontStyle: 'italic', lineHeight: '1.6' }}>
+                  "Menjadi pusat pendidikan Islam Salafiyah unggul yang melahirkan generasi Rabbani, mutafaqqih fiddin, berakhlakul karimah, serta mandiri dalam bermasyarakat."
+                </p>
+              </div>
+
+              <h3 className="modal-section-title">
+                <CheckCircle2 size={22} color="var(--emerald-600)" />
+                Misi Pesantren
+              </h3>
+              <ul className="modal-list">
+                <li>Melestarikan dan mengajarkan ilmu-ilmu syariat Islam berbasis Kitab Kuning (Al-Kutub Al-Mu'tabarah).</li>
+                <li>Menerapkan metode pembelajaran tradisional salafiyah yang efektif melalui Sorogan, Bandongan, dan Bahtsul Masail.</li>
+                <li>Membentuk karakter santri yang berbakti kepada orang tua, guru, serta memiliki adab dan budi pekerti luhur.</li>
+                <li>Menanamkan jiwa kemandirian, kedisiplinan, dan kedamaian berbangsa.</li>
+              </ul>
+
+              <h3 className="modal-section-title">
+                <Heart size={22} color="var(--emerald-600)" />
+                Pilar Metode Pembelajaran
+              </h3>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginTop: '16px' }}>
+                <div style={{ background: 'var(--slate-100)', padding: '18px', borderRadius: '12px' }}>
+                  <h4 style={{ color: 'var(--emerald-900)', marginBottom: '8px', fontSize: '1.05rem' }}>Metode Sorogan</h4>
+                  <p style={{ fontSize: '0.9rem', color: 'var(--slate-600)', lineHeight: '1.5' }}>Setoran membaca kitab secara individual di hadapan Kiai/Ustaz untuk memastikan ketepatan nahu, saraf, dan pemahaman makna secara presisi.</p>
+                </div>
+                <div style={{ background: 'var(--slate-100)', padding: '18px', borderRadius: '12px' }}>
+                  <h4 style={{ color: 'var(--emerald-900)', marginBottom: '8px', fontSize: '1.05rem' }}>Metode Bandongan</h4>
+                  <p style={{ fontSize: '0.9rem', color: 'var(--slate-600)', lineHeight: '1.5' }}>Kajian majelis di mana Kiai membaca dan menerjemahkan kitab, sementara santri memaknai (ngabsahi) dan mendengarkan dengan saksama.</p>
+                </div>
+                <div style={{ background: 'var(--slate-100)', padding: '18px', borderRadius: '12px' }}>
+                  <h4 style={{ color: 'var(--emerald-900)', marginBottom: '8px', fontSize: '1.05rem' }}>Bahtsul Masail</h4>
+                  <p style={{ fontSize: '0.9rem', color: 'var(--slate-600)', lineHeight: '1.5' }}>Musyawarah fiqih kontemporer untuk melatih kedalaman argumentasi hukum Islam berdasarkan ibarat kitab-kitab salaf.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </>
   );
 }
