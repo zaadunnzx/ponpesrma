@@ -313,7 +313,7 @@ function Home() {
           <h3 style={{ color: 'var(--gold-400)', marginBottom: '16px' }}>Ponpes RMA Sedan</h3>
           <p style={{ color: 'var(--slate-600)', marginBottom: '40px' }}>Mencetak Generasi Rabbani yang Tangguh.</p>
           <div style={{ borderTop: '1px solid var(--slate-800)', paddingTop: '20px', color: 'var(--slate-600)', fontSize: '0.875rem' }}>
-            &copy; 2026 Ponpes RMA Sedan. Crafted by Zadun Nafiq.
+            &copy; 2026 Ponpes RMA Sedan. All rights reserved.
           </div>
         </div>
       </footer>
